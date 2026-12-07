@@ -13,6 +13,7 @@ import org.jetbrains.annotations.NotNull;
 public class MailWorkflow implements IFunction<IWorkflowObject> {
     private static final Logger logger = Logger.getLogger(MailWorkflow.class);
 
+    // nosemgrep: polarion-workflow-function-no-authz - Polarion runs workflow functions as the user who triggers the transition, and save() checks that user's permissions
     @Override
     public void execute(@NotNull ICallContext<IWorkflowObject> callContext, @NotNull IArguments arguments) {
         IWorkflowObject workflowObject = callContext.getTarget();
