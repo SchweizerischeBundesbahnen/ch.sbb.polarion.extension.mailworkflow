@@ -1,5 +1,28 @@
 # Changelog
 
+## [5.0.0](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/compare/v4.2.0...v5.0.0) (2026-12-07)
+
+
+### ⚠ BREAKING CHANGES
+
+* the extension requires Polarion 2612.
+
+### Features
+
+* build against Polarion 2612 ([#290](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/issues/290)) ([67691bf](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/commit/67691bfcf9caba99140d017b0ae6964b4a889af7)), closes [#289](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/issues/289)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @vitejs/plugin-react to v6.3.1 ([#296](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/issues/296)) ([5b61ef4](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/commit/5b61ef4db58454678f31c7b4df26ef4ff6e4f4c2))
+* **deps:** update dependency ch.sbb.polarion.extensions:ch.sbb.polarion.extension.generic to v17.0.1 ([#292](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/issues/292)) ([0984068](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/commit/098406882342b2fc4221dbf4479589a1144c6386))
+* **deps:** update dependency eslint-plugin-jsx-a11y-x to v0.2.1 ([#297](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/issues/297)) ([bc8eecf](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/commit/bc8eecf26ba49c1ecd7e7aea3dad073955a687bc))
+* **deps:** update dependency globals to v17.15.0 ([#293](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/issues/293)) ([14f6701](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/commit/14f670199e67f5ce48b700fdc62ee9eb97092310))
+* **deps:** update dependency playwright to v1.65.2 ([#294](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/issues/294)) ([34a74cd](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/commit/34a74cdb81aeabab0339fede5955b0432af745e1))
+* **deps:** update dependency prettier to v3.10.2 ([#298](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/issues/298)) ([6734165](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/commit/6734165583087c9799594b9b5eca8612ae0f3f54))
+* **deps:** update dependency vite to v8.4.1 ([#295](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/issues/295)) ([de5ca78](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/commit/de5ca78d097f7bac95b39a2da04d86828994933d))
+* suppress the false workflow authz finding ([#301](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/issues/301)) ([0ad1df7](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/commit/0ad1df72a1a79ec17c3afaf3504601fdcb94f526)), closes [#300](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/issues/300)
+
 ## [4.2.0](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/compare/v4.1.0...v4.2.0) (2026-12-02)
 
 
