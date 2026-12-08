@@ -81,7 +81,7 @@ public final class MessageConfigurator {
 
     public static MimeMessage configureWorkflowMessage(@NotNull MimeMessage message, @NotNull IWorkItem workItem, @NotNull IArguments arguments) throws MessagingException, URISyntaxException {
         message.setSentDate(new Date());
-        message.addHeaderLine("X-MS-TNEF-Correlator");
+        message.setHeader("X-MS-TNEF-Correlator", "");
         message.addHeader("Method", workItem.getValue(EVENT_UID) instanceof String ? Method.VALUE_REQUEST : Method.VALUE_PUBLISH);
         message.addHeader("Component", Component.VEVENT);
 

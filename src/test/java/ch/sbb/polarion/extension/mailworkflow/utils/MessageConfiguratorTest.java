@@ -48,7 +48,7 @@ class MessageConfiguratorTest {
         MimeMessage message = MessageConfigurator.configureWorkflowMessage(new MimeMessage(Session.getInstance(props, getTestAuthenticator(props))), workItem, arguments);
 
         assertNotNull(message.getSentDate());
-        assertTrue(Collections.list(message.getAllHeaderLines()).contains("X-MS-TNEF-Correlator"));
+        assertArrayEquals(new String[]{""}, message.getHeader("X-MS-TNEF-Correlator"));
         assertArrayEquals(new String[]{"REQUEST"}, message.getHeader("Method"));
         assertArrayEquals(new String[]{"VEVENT"}, message.getHeader("Component"));
 
@@ -62,6 +62,22 @@ class MessageConfiguratorTest {
         MimeBodyPart mimeBodyPart = (MimeBodyPart) bodyPart;
         assertArrayEquals(new String[]{"urn:content-classes:calendarmessage"}, mimeBodyPart.getHeader("Content-Class"));
         assertArrayEquals(new String[]{"calendar_message"}, mimeBodyPart.getHeader("Content-ID"));
+    }
+
+    @Test
+    @SneakyThrows
+    void testEveryHeaderLineHasNameAndValue() {
+        IWorkItem workItem = mockWorkItem(FIXED_DUE_DATE);
+
+        IArguments arguments = mockArguments();
+
+        Properties props = getProperties();
+        MimeMessage message = MessageConfigurator.configureWorkflowMessage(new MimeMessage(Session.getInstance(props, getTestAuthenticator(props))), workItem, arguments);
+
+        // RFC 5322, section 2.2: a header field is a name, a colon and a body
+        for (String headerLine : Collections.list(message.getAllHeaderLines())) {
+            assertTrue(headerLine.matches("^[!-9;-~]+:.*"), "Malformed header line: " + headerLine);
+        }
     }
 
     @Test
