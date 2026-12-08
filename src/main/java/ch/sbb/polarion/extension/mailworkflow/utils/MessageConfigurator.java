@@ -20,6 +20,7 @@ import net.fortuna.ical4j.model.property.Method;
 import net.fortuna.ical4j.model.property.Organizer;
 import net.fortuna.ical4j.model.property.Priority;
 import net.fortuna.ical4j.model.property.ProdId;
+import net.fortuna.ical4j.model.property.Sequence;
 import net.fortuna.ical4j.model.property.Uid;
 import net.fortuna.ical4j.model.property.Url;
 import net.fortuna.ical4j.model.property.XProperty;
@@ -211,8 +212,12 @@ public final class MessageConfigurator {
         Uid eventUid = getEventUid(workItem);
         event.add(eventUid);
 
+        // The field holds the number of invitations sent so far, which is the sequence of this one (RFC 5545, 3.8.7.4)
+        int eventSequence = getEventSequence(workItem);
+        event.add(new Sequence(eventSequence));
+
         workItem.setValue(EVENT_UID, eventUid.getValue());
-        workItem.setValue(EVENT_SEQUENCE, String.valueOf(getEventSequence(workItem) + 1));
+        workItem.setValue(EVENT_SEQUENCE, String.valueOf(eventSequence + 1));
 
         event.add(new Organizer(sender));
 

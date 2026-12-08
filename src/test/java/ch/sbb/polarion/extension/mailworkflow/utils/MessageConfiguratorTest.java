@@ -28,6 +28,7 @@ import static org.junit.jupiter.api.Assertions.*;
 import static org.mockito.ArgumentMatchers.*;
 import static org.mockito.ArgumentMatchers.isNull;
 import static org.mockito.Mockito.mock;
+import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
 @ExtendWith(MockitoExtension.class)
@@ -695,6 +696,38 @@ class MessageConfiguratorTest {
         MimeMessage message = MessageConfigurator.configureWorkflowMessage(new MimeMessage(Session.getInstance(props, getTestAuthenticator(props))), workItem, arguments);
 
         assertEquals(new InternetAddress("recipient@company.com"), message.getAllRecipients()[0]);
+    }
+
+    @Test
+    @SneakyThrows
+    void testFirstInvitationHasSequenceZero() {
+        IWorkItem workItem = mockWorkItemWithSequence(null);
+
+        IArguments arguments = mockCalendarArguments();
+        when(arguments.getAsString(eq("eventSummary"), isNull())).thenReturn(null);
+
+        Properties props = getProperties();
+        MimeMessage message = MessageConfigurator.configureWorkflowMessage(new MimeMessage(Session.getInstance(props, getTestAuthenticator(props))), workItem, arguments);
+
+        MimeBodyPart mimeBodyPart = (MimeBodyPart) ((Multipart) message.getContent()).getBodyPart(0);
+        assertTrue(getCalendarContent(mimeBodyPart).contains("SEQUENCE:0"));
+        verify(workItem).setValue("eventSequence", "1");
+    }
+
+    @Test
+    @SneakyThrows
+    void testRepeatedInvitationHasStoredSequence() {
+        IWorkItem workItem = mockWorkItemWithSequence("5");
+
+        IArguments arguments = mockCalendarArguments();
+        when(arguments.getAsString(eq("eventSummary"), isNull())).thenReturn(null);
+
+        Properties props = getProperties();
+        MimeMessage message = MessageConfigurator.configureWorkflowMessage(new MimeMessage(Session.getInstance(props, getTestAuthenticator(props))), workItem, arguments);
+
+        MimeBodyPart mimeBodyPart = (MimeBodyPart) ((Multipart) message.getContent()).getBodyPart(0);
+        assertTrue(getCalendarContent(mimeBodyPart).contains("SEQUENCE:5"));
+        verify(workItem).setValue("eventSequence", "6");
     }
 
     @Test
