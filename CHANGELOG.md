@@ -1,5 +1,17 @@
 # Changelog
 
+## [5.0.1](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/compare/v5.0.0...v5.0.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* add the sequence to the calendar invitation ([#306](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/issues/306)) ([a47f688](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/commit/a47f688ffd93abd0802c5c17b00807d5d58fe716)), closes [#303](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/issues/303)
+* apply the SMTP protocol of Polarion 2612 ([#308](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/issues/308)) ([13020d4](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/commit/13020d497275bb950e44dffb26f2994819f11ccc))
+* **deps:** update dependency @trivago/prettier-plugin-sort-imports to v6.1.0 ([#311](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/issues/311)) ([17a811d](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/commit/17a811dc9e0b512065b28c9f13a00c5eb649833f))
+* **deps:** update dependency typescript-eslint to v8.75.0 ([#310](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/issues/310)) ([79e6d41](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/commit/79e6d4148867044671005ab59944d0d2228a3b87))
+* give the TNEF correlator header a value ([#305](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/issues/305)) ([436e9cc](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/commit/436e9cc17b06fb9b4de5bf9da82b36d55cf34deb)), closes [#302](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/issues/302)
+* update generic to 17.0.4 ([#309](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/issues/309)) ([8101ab9](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/commit/8101ab9421fed3ae7ef25d0c88377072ec682d38))
+
 ## [5.0.0](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/compare/v4.2.0...v5.0.0) (2026-12-07)
 
 
