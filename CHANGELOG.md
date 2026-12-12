@@ -1,5 +1,13 @@
 # Changelog
 
+## [5.0.2](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/compare/v5.0.1...v5.0.2) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-config-prettier to v10.2.0 ([#315](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/issues/315)) ([1434baa](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/commit/1434baaa9eb85f7e87834c7baff51d3ac0f83a3e))
+* **deps:** update dependency vite to v8.4.2 ([#313](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/issues/313)) ([bd6f71a](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/commit/bd6f71aa3c8e13354c8d4b945da86aec3e895d7f))
+
 ## [5.0.1](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.mailworkflow/compare/v5.0.0...v5.0.1) (2026-12-11)
 
 
